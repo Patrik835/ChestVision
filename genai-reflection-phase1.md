@@ -1,4 +1,5 @@
 # Reflection on GenAI usage
+**Phase I AI-pair:** Patrik Palenčár k52202321, André Ferdinánd k12522553
 
 This document reflects on the integration of generative AI during the phase 1 of our project, where we have evaluated a pre-trained model on the CheXpert dataset as a black box.
 
@@ -26,4 +27,5 @@ While AI accelerated code generation and visual design, rigorous human oversight
 We performed direct manual reviews of some of the X-ray images of the extreme clusters the model was predicting, to see what was going on, and what they had in common.
 
 Also we spent a lot of time verifying the generated code, modifying it, adjusting prompts and always checking the AI analytical claims.
+
 
