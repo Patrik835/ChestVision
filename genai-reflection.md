@@ -1,4 +1,5 @@
 # Reflection on GenAI usage
+**Phase I AI-pair:** Patrik Palenčár k52202321, André Ferdinánd k12522553
 
 This document reflects on the integration of generative AI throughout both phases of our project, where we evaluated a pre-trained DenseNet121 model on the CheXpert dataset. In Phase I, we investigated the model's behavior as a black box, while in Phase II, we examined its internal representations and decision-making mechanisms. The two pairs switched roles between phases, allowing all group members to experience both AI-assisted and human-only approaches.
 
